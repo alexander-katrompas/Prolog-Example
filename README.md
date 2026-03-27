@@ -17,7 +17,7 @@ The purpose of this example is to show:
 ## File in This Example
 
 - `example.pl` — the complete Prolog example
-
+- `install_Prolog.pdf` — an installation guide for Ubuntu 24.04
 ---
 
 ## What This Example Represents
